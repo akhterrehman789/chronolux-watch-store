@@ -1,0 +1,116 @@
+The current UI design is very poor and does not look premium at all. The colors are too basic, the layout feels weak, and the overall design does not look eye-catching or professional.
+
+I need you to redesign the entire frontend with a luxury premium watch store look.
+
+Please improve the UI completely and make it look high-end, modern, clean, and visually attractive.
+
+Main requirements:
+
+1. Premium Luxury Design
+- Use a luxury color palette: black, white, gold, dark charcoal, cream, and soft gray.
+- Avoid cheap, random, or overly colorful UI.
+- The design should feel like a high-end watch brand website.
+- Use elegant spacing, premium typography, and clean layouts.
+- Make every section look polished and professional.
+
+2. Eye-Catching Hero Section
+- Create a strong luxury hero banner.
+- Use high-quality watch images.
+- Add premium heading, short text, and clear CTA buttons.
+- Add smooth animation to hero text and images.
+- The hero section should immediately feel premium.
+
+3. High-Quality Images
+- Replace poor/low-quality images with premium watch/luxury lifestyle images.
+- Product cards should have clean, sharp, professional product images.
+- Add hover zoom effect on product images.
+- Add secondary image hover effect if possible.
+
+4. Better Product Cards
+- Product cards should look premium.
+- Add soft shadows, rounded corners, gold accents, hover effects, rating stars, wishlist icon, compare icon, quick view button, and add to cart button.
+- Product cards should not look flat or boring.
+- On hover, card should lift slightly with smooth animation.
+
+5. Smooth Animations
+- Add scroll reveal animations.
+- Add hover animations on buttons, cards, images, icons, and sections.
+- Add smooth transitions everywhere.
+- Add animated mobile menu.
+- Add animated filter drawer.
+- Add toast animations.
+- Add skeleton loading shimmer.
+
+6. Premium Header
+- Create a sticky luxury header.
+- Add top announcement bar.
+- Add logo, menu, search, wishlist, compare, cart, and account icons.
+- Header should look modern and premium on both desktop and mobile.
+
+7. Premium Homepage Sections
+Improve all homepage sections:
+- Hero banner
+- Shop by category
+- Featured products
+- New arrivals
+- Best sellers
+- Luxury collection banner
+- Brand logos
+- Why choose us
+- Customer reviews
+- Instagram/lifestyle gallery
+- Newsletter
+- Footer
+
+Each section should have premium spacing, better visuals, and modern design.
+
+8. Improve Shop Page
+- Product listing should look clean and professional.
+- Sidebar filters should look modern.
+- Mobile filter drawer should be smooth.
+- Sorting, search, active filters, and pagination should be styled properly.
+- Empty result and loading states should look polished.
+
+9. Improve Product Detail Page
+- Product detail page should look like a real premium ecommerce page.
+- Add large product gallery, thumbnails, zoom effect, premium product info layout, trust badges, specifications table, shipping/warranty/return tabs, related products, and sticky mobile add-to-cart.
+
+10. Improve Cart, Checkout, Wishlist, Compare
+- Cart page should look clean and premium.
+- Checkout page should look professional and trustworthy.
+- Wishlist and compare pages should have polished layouts.
+- Add proper empty states with icons/images.
+
+11. Responsive Design
+- Make the entire website fully responsive.
+- Mobile design should be excellent, not just adjusted.
+- Buttons should be touch-friendly.
+- Product grid should look good on all screen sizes.
+- Header, cart, checkout, filters, and product detail must work perfectly on mobile.
+
+12. Functionality Required
+Keep all existing functionality and improve it:
+- Add to cart
+- Remove from cart
+- Update quantity
+- Cart count update
+- Wishlist add/remove
+- Wishlist count update
+- Compare add/remove
+- Compare count update
+- Product search
+- Product filters
+- Product sorting
+- Pagination
+- Quick view modal
+- Checkout form validation
+- Contact form validation
+- Newsletter validation
+- Recently viewed products
+- localStorage persistence
+- Toast notifications
+
+13. Final Quality Requirement
+The final website should not look like a basic Bootstrap template. It should look like a professional premium luxury watch ecommerce frontend with strong visuals, high-quality images, smooth animations, modern UI, and complete frontend functionality.
+
+Please redesign the entire UI carefully and make it visually impressive.
