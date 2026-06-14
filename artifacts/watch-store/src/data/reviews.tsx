@@ -1,0 +1,7 @@
+export const reviews = [
+  { id: 1, name: "James Wilson", location: "New York, USA", avatar: "JW", rating: 5, title: "Exceptional quality and service", body: "The watch arrived in pristine condition. The packaging was beautiful, and the customer service team was very helpful with my sizing questions.", date: "2023-10-15", productId: 1, verified: true },
+  { id: 2, name: "Sarah Chen", location: "London, UK", avatar: "SC", rating: 4, title: "Beautiful timepiece", body: "Bought this as an anniversary gift. It's stunning in person. Took off one star because shipping took a day longer than expected.", date: "2023-11-02", productId: 2, verified: true },
+  { id: 3, name: "Michael Roberts", location: "Sydney, UK", avatar: "MR", rating: 5, title: "Perfect daily wearer", body: "I've been wearing this every day since I got it. It keeps perfect time and goes with almost any outfit.", date: "2023-11-20", productId: 1, verified: true },
+  { id: 4, name: "Elena Rodriguez", location: "Madrid, Spain", avatar: "ER", rating: 5, title: "Stunning dial", body: "The dial is even more mesmerizing in the sunlight. Photos do not do it justice.", date: "2023-12-05", productId: 3, verified: true },
+  { id: 5, name: "David Kim", location: "Toronto, CA", avatar: "DK", rating: 4.5, title: "Great value for the price", body: "You get a lot of watch for the money here. The finishing is well above its price point.", date: "2023-12-18", productId: 4, verified: true }
+];
